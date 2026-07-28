@@ -1,3 +1,5 @@
+NOTE: This file was created later at 28.07.2026 and git-pushed. It was not present in the 09.06.26 version of the atac pipeline folder in our group folder.
+
 According to the read_me.txt file in our group's annotaions folder:
 
 cat /fast/AG_Bunina/annotations/hg38/readme.txt 
